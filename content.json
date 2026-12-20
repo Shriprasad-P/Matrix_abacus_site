@@ -102,7 +102,7 @@
   "results": [
     {
       "label": "Student Results",
-      "href": "pdfs/student-results.pdf",
+      "href": "pdfs/student-results-2026.pdf",
       "driveId": ""
     }
   ],
@@ -171,7 +171,7 @@
     "subtitle": "Transform your child’s relationship with numbers through our proven abacus and mental math training program",
     "primaryCta": {
       "label": "View Results",
-      "href": "pdfs/student-results.pdf",
+      "href": "pdfs/student-results-2026.pdf",
       "target": "_blank"
     },
     "secondaryCta": {
